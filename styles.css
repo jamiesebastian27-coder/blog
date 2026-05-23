@@ -1,0 +1,44 @@
+body{
+    font-family: cursive;
+    margin: 0;
+    background: rgba(119, 255, 57, 0.657) ;
+    text-align: center;
+}
+header{
+    background-color: rgb(158, 44, 215);
+    color: rgb(255, 234, 46);
+    text-align: center;
+    padding: 20px;
+
+}
+nav{
+    background-color: rgb(242, 255, 160);
+    padding: 10px;
+}
+
+nav a{
+    color: rgb(18, 156, 255);
+    text-decoration: none;
+    margin: 10px;
+
+}
+
+article{
+    padding: 20px;
+    background-color: rgb(123, 209, 185);
+    border: 5px solid rgb(0, 0, 0);
+    border-radius: 90px;
+}
+
+img{
+    border-radius: 30px;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+aside{
+    background-color: rgb(242, 255, 160);
+    padding: 20px;
+    border: 5px solid rgb(0, 0, 0);
+    border-radius: 50px;
+    margin-top: 20px;
+}
